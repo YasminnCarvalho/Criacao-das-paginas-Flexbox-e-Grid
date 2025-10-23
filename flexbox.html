@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Introdução ao Flexbox</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="flexbox.css">
+</head>
+<body>
+
+ <header>
+    <h1>Flexbox - Aula de CSS</h1>
+    <a href="index.html">⬅ Voltar ao Hub</a>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>O que é o Flexbox?</h2>
+      <p>
+        O <strong>Flexbox</strong> (Flexible Box Layout) é um modelo de layout do CSS que permite organizar,
+        alinhar e distribuir elementos dentro de um contêiner de forma mais simples e eficiente.
+      </p>
+      <p>
+        Para ativar o Flexbox, usamos <code>display: flex;</code> no elemento pai, tornando todos os elementos
+        internos “itens flexíveis”.
+      </p>
+    </section>
+
+    <section>
+      <h2>Eixos do Flexbox</h2>
+      <p>
+        O Flexbox trabalha com dois eixos:
+      </p>
+      <ul>
+        <li><strong>Eixo principal (main axis):</strong> é o eixo no qual os itens são dispostos (horizontal por padrão).</li>
+        <li><strong>Eixo cruzado (cross axis):</strong> é o eixo perpendicular ao principal (vertical por padrão).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Propriedades Principais do Contêiner Flex</h2>
+      <p>
+        As propriedades aplicadas ao elemento pai definem como os itens serão organizados:
+      </p>
+      <ul>
+        <li><code>flex-direction</code>: define a direção dos itens (row, column, etc.);</li>
+        <li><code>justify-content</code>: alinha os itens no eixo principal;</li>
+        <li><code>align-items</code>: alinha os itens no eixo cruzado;</li>
+        <li><code>flex-wrap</code>: permite que os itens quebrem linha se necessário;</li>
+        <li><code>align-content</code>: ajusta o espaçamento entre linhas múltiplas.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Propriedades dos Itens Flex</h2>
+      <ul>
+        <li><code>order</code>: muda a ordem do item;</li>
+        <li><code>flex-grow</code>: define quanto o item pode crescer;</li>
+        <li><code>flex-shrink</code>: define quanto o item pode encolher;</li>
+        <li><code>flex-basis</code>: define o tamanho inicial do item;</li>
+        <li><code>align-self</code>: alinha individualmente um item.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Exemplo Prático</h2>
+      <div class="flex-demo">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+      </div>
+
+      <p>
+        Neste exemplo, o contêiner usa <code>display: flex;</code> e <code>justify-content: space-around;</code>,
+        o que distribui os itens de forma igual no eixo principal.
+      </p>
+    </section>
+
+    <section>
+      <h2>Alterando Direções e Alinhamentos</h2>
+
+      <div class="flex-demo row">
+        <div class="flex-item">Linha</div>
+        <div class="flex-item">Padrão</div>
+      </div>
+
+      <div class="flex-demo column">
+        <div class="flex-item">Coluna</div>
+        <div class="flex-item">Flex</div>
+      </div>
+
+      <p>
+        A propriedade <code>flex-direction</code> controla a direção dos itens:
+        <code>row</code> (linha) ou <code>column</code> (coluna).
+      </p>
+    </section>
+
+    <section>
+      <h2>Atividade Prática</h2>
+      <p>Crie uma página que contenha:</p>
+      <ul>
+        <li>Um contêiner com três caixas usando <code>display: flex</code>;</li>
+        <li>Teste diferentes valores de <code>justify-content</code> e <code>align-items</code>;</li>
+        <li>Experimente mudar a direção dos itens com <code>flex-direction</code>;</li>
+        <li>Adicione mais caixas e teste o comportamento com <code>flex-wrap</code>.</li>
+      </ul>
+    </section>
+
+    <section class="teste-css">
+      <h2>🧩 Área de Testes</h2>
+      <p>Modifique as classes abaixo no arquivo <strong>flexbox.css</strong> e veja como o layout muda!</p>
+
+      <div class="teste-container">
+        <div class="caixa caixa1">.caixa1</div>
+        <div class="caixa caixa2">.caixa2</div>
+        <div class="caixa caixa3">.caixa3</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Yasminn Carvalho — Projeto de Estudo sobre Flexbox © 2025</p>
+  </footer>
+
+</body>
+</html>

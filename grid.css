@@ -1,0 +1,122 @@
+/* ====== Demonstrações de Grid ====== */
+.grid-demo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.grid-item {
+  background: #00d8ff;
+  color: #000;
+  text-align: center;
+  font-weight: bold;
+  padding: 30px 0;
+  border-radius: 8px;
+}
+
+/* ====== Exemplo de layout de página ====== */
+.grid-layout {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 60px auto 60px;
+  gap: 10px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.grid-layout .item {
+  background: #90e0ef;
+  color: #000;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.header {
+  grid-column: 1 / 3;
+  background: #0077b6;
+  color: white;
+}
+
+.sidebar {
+  background: #00b4d8;
+}
+
+.content {
+  background: #caf0f8;
+}
+
+.footer {
+  grid-column: 1 / 3;
+  background: #03045e;
+  color: white;
+}
+
+/* ====== Área de Testes ====== */
+.teste-css {
+  background: rgba(255,255,255,0.05);
+  margin-top: 40px;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.teste-css h2 {
+  color: #00d8ff;
+  margin-bottom: 10px;
+}
+
+.teste-container {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.caixa {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+/* ====== Classes para alteração ====== */
+.caixa1 {
+  background: lightcoral;
+}
+
+.caixa2 {
+  background: lightblue;
+}
+
+.caixa3 {
+  background: lightgreen;
+}
+
+/* ====== Exemplo Responsivo ====== */
+@media (max-width: 600px) {
+  .grid-demo {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .header, .footer {
+    grid-column: 1;
+  }
+
+  .teste-container {
+    grid-template-columns: 1fr;
+  }
+}

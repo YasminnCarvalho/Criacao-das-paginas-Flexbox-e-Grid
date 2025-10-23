@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grid - Aula de CSS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="grid.css">
+</head>
+<body>
+
+  <header>
+    <h1>Grid - Aula de CSS</h1>
+    <a href="index.html">⬅ Voltar ao Hub</a>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>O que é o Grid?</h2>
+      <p>
+        O <strong>CSS Grid Layout</strong> é um sistema bidimensional que permite criar layouts complexos e organizados,
+        controlando linhas e colunas com facilidade.
+      </p>
+      <p>
+        Para ativar o Grid, aplicamos <code>display: grid;</code> no elemento pai.
+        Assim, seus elementos internos passam a se alinhar automaticamente dentro de uma grade.
+      </p>
+    </section>
+
+    <section>
+      <h2>Propriedades Principais do Grid Container</h2>
+      <ul>
+        <li><code>grid-template-columns</code>: define quantas colunas e seus tamanhos;</li>
+        <li><code>grid-template-rows</code>: define as linhas e seus tamanhos;</li>
+        <li><code>gap</code>: adiciona espaçamento entre as células;</li>
+        <li><code>justify-items</code>: alinha os itens horizontalmente;</li>
+        <li><code>align-items</code>: alinha os itens verticalmente.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Propriedades dos Itens Grid</h2>
+      <ul>
+        <li><code>grid-column</code>: controla a posição e o tamanho do item nas colunas;</li>
+        <li><code>grid-row</code>: controla a posição e o tamanho do item nas linhas;</li>
+        <li><code>justify-self</code> e <code>align-self</code>: ajustam o alinhamento individual de um item.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Exemplo Prático</h2>
+      <div class="grid-demo">
+        <div class="grid-item">1</div>
+        <div class="grid-item">2</div>
+        <div class="grid-item">3</div>
+        <div class="grid-item">4</div>
+        <div class="grid-item">5</div>
+        <div class="grid-item">6</div>
+      </div>
+      <p>
+        Neste exemplo, o contêiner usa <code>display: grid;</code> e define
+        <code>grid-template-columns: repeat(3, 1fr);</code>,
+        criando três colunas de tamanhos iguais.
+      </p>
+    </section>
+
+    <section>
+      <h2>Exemplo com Linhas e Colunas Específicas</h2>
+      <div class="grid-layout">
+        <div class="item header">Cabeçalho</div>
+        <div class="item sidebar">Menu Lateral</div>
+        <div class="item content">Conteúdo</div>
+        <div class="item footer">Rodapé</div>
+      </div>
+      <p>
+        Aqui criamos um layout clássico de página com Grid, definindo linhas e colunas fixas.
+      </p>
+    </section>
+
+    <section>
+      <h2>Atividade Prática</h2>
+      <p>Monte uma página contendo:</p>
+      <ul>
+        <li>Um contêiner com <code>display: grid</code>;</li>
+        <li>Defina pelo menos 3 colunas usando <code>grid-template-columns</code>;</li>
+        <li>Experimente usar <code>gap</code> para espaçamento;</li>
+        <li>Adicione uma área de conteúdo que ocupe mais de uma coluna com <code>grid-column</code>.</li>
+      </ul>
+    </section>
+
+    <section class="teste-css">
+      <h2>🧩 Área de Testes</h2>
+      <p>Modifique as classes abaixo no arquivo <strong>grid.css</strong> para observar os efeitos do Grid.</p>
+
+      <div class="teste-container">
+        <div class="caixa caixa1">.caixa1</div>
+        <div class="caixa caixa2">.caixa2</div>
+        <div class="caixa caixa3">.caixa3</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Yasminn Carvalho — Projeto de Estudo sobre Grid © 2025</p>
+  </footer>
+
+</body>
+</html>
